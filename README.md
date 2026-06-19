@@ -1,4 +1,4 @@
-# Oil-Shock-Interfin
+# Oil-Shock-International Finance Final Assignment
 
 Daily IDX **sector index** data via [Invezgo API](https://api.invezgo.com/documentation) (paid BEI data feed).
 
