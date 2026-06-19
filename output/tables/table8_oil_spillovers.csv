@@ -1,0 +1,22 @@
+Quantile,Sector,WTI_to_sector,Sector_to_WTI,NPDC_WTI_sector
+0.05,Energy,0.907,1.476,0.57
+0.05,Basic Materials,0.231,0.369,0.138
+0.05,Industrials,0.122,0.357,0.234
+0.05,Transport,0.064,0.052,-0.013
+0.05,Cyclicals,0.706,0.71,0.004
+0.05,Non-Cyclicals,1.041,0.328,-0.713
+0.05,Financials,0.004,0.007,0.003
+0.5,Energy,0.966,0.996,0.03
+0.5,Basic Materials,0.107,0.211,0.104
+0.5,Industrials,0.226,0.12,-0.106
+0.5,Transport,0.189,0.013,-0.176
+0.5,Cyclicals,0.047,0.071,0.024
+0.5,Non-Cyclicals,0.01,0.009,-0.001
+0.5,Financials,0.005,0.004,-0.001
+0.95,Energy,1.482,1.506,0.024
+0.95,Basic Materials,0.357,0.661,0.304
+0.95,Industrials,0.48,0.23,-0.251
+0.95,Transport,0.067,0.547,0.48
+0.95,Cyclicals,0.488,0.885,0.397
+0.95,Non-Cyclicals,0.281,0.369,0.088
+0.95,Financials,0.043,0.511,0.468
